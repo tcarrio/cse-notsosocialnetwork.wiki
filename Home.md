@@ -11,8 +11,8 @@ For the time being I'm going to stop making commits to the README and place valu
 
 |Category|Result|Percentage (+gap)|
 |:-------|:-----|:---------|
-|Web Design IDE|[Adobe Brackets](https://github.com/tcarrio/cse-notsosocialnetwork/wiki/Development-Environments|100%|
-|Web Development IDE|[IntelliJ IDEA](https://github.com/tcarrio/cse-notsosocialnetwork/wiki/Development-Environments|100%|
+|Web Design IDE|[Adobe Brackets](https://github.com/tcarrio/cse-notsosocialnetwork/wiki/Development-Environments)|100%|
+|Web Development IDE|[IntelliJ IDEA](https://github.com/tcarrio/cse-notsosocialnetwork/wiki/Development-Environments)|100%|
 |Database|[MariaDB](https://github.com/tcarrio/cse-notsosocialnetwork/wiki/Database)|50% (+25%)|
 |Client-Side Frameworks|[Bootstrap](https://github.com/tcarrio/cse-notsosocialnetwork/wiki/Bootstrap)|50% (+25%)|
 ||[Ember/JQuery](https://github.com/tcarrio/cse-notsosocialnetwork/wiki/JQuery-Ember)|25%(tied)|
