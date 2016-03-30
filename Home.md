@@ -9,6 +9,10 @@ For the time being I'm going to stop making commits to the README and place valu
 * [Database](https://github.com/tcarrio/cse-notsosocialnetwork/wiki/Database)
 * [Development Environments](https://github.com/tcarrio/cse-notsosocialnetwork/wiki/Development-Environments)
 
+A vote was taken on the following categories to determine how our application would be built
+
+###Here are the results:
+
 |Category|Result|Percentage (+gap)|
 |:-------|:-----|:---------|
 |Web Design IDE|[Adobe Brackets](https://github.com/tcarrio/cse-notsosocialnetwork/wiki/Development-Environments)|100%|
